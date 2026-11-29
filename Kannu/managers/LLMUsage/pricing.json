@@ -92,10 +92,10 @@
 ,
     {
       "id": "openai/o4-mini",
-      "name": "OpenAI: o4 Mini",
+      "name": "",
       "pricing": {
-        "prompt": "0.0000011",
-        "completion": "0.0000044"
+        "prompt": "",
+        "completion": ""
       }
     }
 ,
@@ -117,5 +117,5 @@
       }
     }
   ],
-  "last_updated": "2026-10-26T02:08:09Z"
+  "last_updated": "2026-11-29T07:03:39Z"
 }
